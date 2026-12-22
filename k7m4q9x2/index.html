@@ -53,11 +53,26 @@
     }
 
     .checklist {
+      list-style: none;
       padding-left: 1.4rem;
     }
 
     .checklist li {
       margin-bottom: 0.6rem;
+    }
+
+    .checklist label {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.6rem;
+      cursor: pointer;
+    }
+
+    .checklist input {
+      flex: none;
+      width: 1rem;
+      height: 1rem;
+      margin: 0.3rem 0 0;
     }
 
     @media (max-width: 600px) {
@@ -122,16 +137,16 @@
 
     <h2>Att lösa</h2>
     <ul class="checklist">
-      <li>☐ Synka wake-up / surprise och tid med Edith.</li>
-      <li>☐ Boka/reka lunchställe för ca 20 personer.</li>
-      <li>☐ Bekräfta pris och boka Inferno Online (Kalle).</li>
-      <li>☐ Sätta ihop turnering och spelschema för LAN.</li>
-      <li>☐ Planera orientering och stationer.</li>
-      <li>☐ Fixa dunkar/hinkar och fulvin till orienteringen.</li>
-      <li>☐ Samordna transporter till Ellery.</li>
-      <li>☐ Samla in material till Lennart-quiz, tal och bildspel.</li>
-      <li>☐ Stämma av slutgiltigt deltagarantal.</li>
-      <li>☐ Betala Ellery senast 26 december.</li>
+      <li><label><input type="checkbox" />Synka wake-up / surprise och tid med Edith.</label></li>
+      <li><label><input type="checkbox" />Boka/reka lunchställe för ca 20 personer.</label></li>
+      <li><label><input type="checkbox" />Bekräfta pris och boka Inferno Online (Kalle).</label></li>
+      <li><label><input type="checkbox" />Sätta ihop turnering och spelschema för LAN.</label></li>
+      <li><label><input type="checkbox" />Planera orientering och stationer.</label></li>
+      <li><label><input type="checkbox" />Fixa dunkar/hinkar och fulvin till orienteringen.</label></li>
+      <li><label><input type="checkbox" />Samordna transporter till Ellery.</label></li>
+      <li><label><input type="checkbox" />Samla in material till Lennart-quiz, tal och bildspel.</label></li>
+      <li><label><input type="checkbox" />Stämma av slutgiltigt deltagarantal.</label></li>
+      <li><label><input type="checkbox" />Betala Ellery senast 26 december.</label></li>
     </ul>
   </main>
 </body>
