@@ -23,6 +23,7 @@ julbord-2026/         index, julbord-2026.ics
 projekt-shower/       index (schema), orientering, poangtavla
 projekt-35/           index, projekt-35.ics
 shower/               index, shower.ics
+svensexa-lennart/     hemlig svensexesida (index)
 ```
 
 Namngivning: små bokstäver och bindestreck, inga mellanslag eller å/ä/ö i filnamn.
